@@ -12,9 +12,9 @@ I design and publish cross-platform mobile apps across healthcare, education, an
 
 ## 🛠️ Tech Stack
 
-**Mobile:** Flutter · Dart · Firebase · SQLite · REST APIs
-**Backend & AI:** Python · Flask · Machine Learning · Whisper · scikit-learn
-**Also:** Supabase · Git · Arduino / IoT
+- **Mobile:** Flutter · Dart · Firebase · SQLite · REST APIs
+- **Backend & AI:** Python · Flask · Machine Learning · Whisper · scikit-learn
+- **Also:** Supabase · Git · Arduino / IoT
 
 ## 📌 Featured Projects
 
