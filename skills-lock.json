@@ -1,0 +1,13 @@
+{
+  "skills": {
+    "opengame": {
+      "commit": "dc0a852e34af34ae778a16868d5c2a837c8ba69a",
+      "computedHash": "41d4ec96b4e67c132c686a20654b263a2f100c4a750bf7168a42a7ec5f894ebb",
+      "ref": "skills",
+      "skillPath": "skills/opengame/SKILL.md",
+      "source": "nexu-io/opengame",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
